@@ -5,6 +5,17 @@
 Tired of logging in to one account after another just to check your balance?
 PnL Board shows all your MetaTrader 5 accounts together on your Android phone, with their combined balance, equity and floating profit/loss.
 
+## Screenshots
+
+The accounts shown are made-up demo data.
+
+<p align="center" dir="ltr">
+<img src="screen_overview.jpg" width="220" alt="Overview">
+<img src="screen_calendar.jpg" width="220" alt="Calendar">
+<img src="screen_history.jpg" width="220" alt="History">
+<img src="screen_reports.jpg" width="220" alt="Reports">
+</p>
+
 ## Features
 - Total balance, equity and open P&L of all accounts
 - Separate card for every account
